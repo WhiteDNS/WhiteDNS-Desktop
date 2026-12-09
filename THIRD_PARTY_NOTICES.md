@@ -7,7 +7,7 @@ WhiteDNS Desktop contains independently licensed components. The WhiteDNS applic
 Soar is a project of **Lantern**, not an original WhiteDNS tunneling protocol.
 
 - Original source: https://github.com/getlantern/soar
-- Upstream version: v0.2.3, commit a8af533d82284f5e6ab13b706552596c108bacf2
+- Upstream version: v0.2.6, commit 2a113bf20907a305c6bfb4b0f49141a88a10b5ce
 - License: Apache License 2.0, retained in `Soar/third_party/soar/LICENSE` and distributed as `licenses/Soar-LICENSE.txt`.
 - WhiteDNS modifications: `Soar/third_party/soar/WHITEDNS_CHANGES.md`.
 - Wrapper and patched engine copied from official WhiteDNS Android 1.6.8, pinned in `vendor/soar.json`. These changes are WhiteDNS modifications, not an upstream Lantern release.

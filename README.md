@@ -35,7 +35,7 @@ in [`vendor/cottendns.json`](./vendor/cottendns.json).
 
 The desktop shell is built with [Wails](https://wails.io), and the proxy hop
 uses [Xray-core](https://github.com/XTLS/Xray-core). The MasterDNS and StormDNS
-engines are vendored in-tree under their own terms. Soar v0.2.3 is Apache-2.0 licensed, with the same WhiteDNS transport changes used in Android 1.6.8; see [third-party notices](THIRD_PARTY_NOTICES.md).
+engines are vendored in-tree under their own terms. Soar v0.2.6 is Apache-2.0 licensed and includes WhiteDNS transport changes; see [third-party notices](THIRD_PARTY_NOTICES.md).
 
 ## Features
 
